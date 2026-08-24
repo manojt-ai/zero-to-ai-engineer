@@ -1,0 +1,13 @@
+Name = input('Enter your name: ')
+Age = input('Enter your age: ')
+Python_level = input('Enter your Python skill level: ')
+Daily_study_time = int(input('How many hours can you study daily? '))
+Career_goal = input('What is your career goal? ')
+
+print('MY AI JOURNEY')
+print('\nHello',Name)
+print('\nAge:',Age)
+print('Python Level:',Python_level)
+print('Daily Study Time: ',Daily_study_time,'hours')
+print('Career Goal: ',Career_goal)
+print('\nI am starting my journey today!')
