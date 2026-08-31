@@ -1,5 +1,12 @@
-projects = ["Python Automation", "Data Analysis", "Machine Learning", "AI Chatbot", "AI Agent" ]
-prices = ["₹2000", "₹3000", "₹5000", "₹7000", "₹10000"]
-    
-for i in range(len(projects)):
-    print(projects[i],":",prices[i])
+earnings = [1000, 5000, 2000, 10000, 3000, 8000]
+
+qualified_projects = 0
+qualified_earnings = 0 
+ 
+for earning in earnings:
+    if earning >=5000:
+        qualified_projects += 1
+        qualified_earnings += earning
+        
+print(f"Qualified Projects: {qualified_projects}")
+print(f"Qualified Earnings: {qualified_earnings}")  
