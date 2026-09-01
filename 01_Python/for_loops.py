@@ -1,12 +1,20 @@
-earnings = [1000, 5000, 2000, 10000, 3000, 8000]
+services = [
+    "Python Automation",
+    "Data Analysis",
+    "AI Chatbot",
+    "AI Agent"
+]
 
-qualified_projects = 0
-qualified_earnings = 0 
- 
-for earning in earnings:
-    if earning >=5000:
-        qualified_projects += 1
-        qualified_earnings += earning
+prices = [2000, 3000, 7000, 10000]
+
+q_services = 0
+q_earnings = 0
+
+for i, (service,price) in enumerate(zip(services,prices),start = 1):
+    print(f"{i}. {service} : {price}")
+    if price >= 5000:
+        q_services += 1
+        q_earnings += price
         
-print(f"Qualified Projects: {qualified_projects}")
-print(f"Qualified Earnings: {qualified_earnings}")  
+print(f"Qualified Services : {q_services} \nQualified Earnings : {q_earnings}")
+        
